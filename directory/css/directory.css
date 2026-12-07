@@ -13,5 +13,5 @@
 .review-edit-links button{background:#fff;color:var(--blue);border:1px solid #c3d6ea;padding:8px 12px;border-radius:8px;font-weight:600}
 .review-edit-links button:hover{background:#edf6ff}
 
-.demo-directory-nav{margin:14px 0 0!important;font-size:13px}.demo-directory-nav a{color:var(--blue);font-weight:750}
+.directory-nav{margin:14px 0 0!important;font-size:13px}.directory-nav a{color:var(--blue);font-weight:750}
 .field .field-note{font-weight:400;margin:0 0 2px}

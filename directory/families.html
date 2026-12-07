@@ -7,17 +7,20 @@
   <title>Family Photo Directory | Our Lady of Guadalupe &amp; St. Patrick</title>
   <link rel="stylesheet" href="css/directory.css">
   <link rel="stylesheet" href="css/families.css">
+  <script defer src="js/store.js"></script>
+<script defer src="js/directory-labels.js"></script>
   <script defer src="js/families.js"></script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-content">
-      <a class="brand" href="../index.html" aria-label="Parish homepage">
+      <a class="brand" href="index.html" data-registration>
         <span class="brand-symbol" aria-hidden="true">✦</span>
         <span><strong>Our Lady of Guadalupe &amp; St. Patrick</strong><small data-i18n="subbrand">The Jesuit Parishes of Milwaukee</small></span>
       </a>
       <div class="directory-header-actions">
-        <a class="header-link" href="index.html" data-i18n="registration">Registration demo</a>
+        <a class="header-link" href="index.html" data-registration data-i18n="registration">Registration</a>
         <button id="switch-language" class="language-toggle" type="button">Español</button>
       </div>
     </div>
@@ -28,7 +31,6 @@
       <h1 data-i18n="title">Find a familiar face.</h1>
       <p data-i18n="subtitle">Explore our parish families and the ministries that bring us together.</p>
     </div>
-    <div class="demo-warning" role="note"><span aria-hidden="true">ⓘ</span><span data-i18n="demo">DEMONSTRATION ONLY — All families and contact details are fictional. This page is publicly accessible and is NOT a private parish directory.</span></div>
     <section class="panel search-panel" aria-labelledby="search-title">
       <div class="search-panel-top">
         <h2 id="search-title" data-i18n="findFamilies">Find families</h2>
@@ -36,7 +38,7 @@
       </div>
       <label class="search-label" for="search" data-i18n="searchLabel">Search family names, adults, or ministries</label>
       <input id="search" class="search-input" type="search" autocomplete="off" placeholder="e.g., Garcia, Reader, Choir" aria-describedby="search-help">
-      <p class="search-help" id="search-help" data-i18n="searchHelp">Searches only information visible to directory members. Private fields are never searchable.</p>
+      <p class="search-help" id="search-help" data-i18n="searchHelp">Search includes the information shown in the directory.</p>
       <div class="filter-grid">
         <label class="filter-label"><span data-i18n="parish">Parish</span><select id="parish"><option value="all">All parishes</option><option value="patrick">St. Patrick's</option><option value="olg">Our Lady of Guadalupe</option><option value="both">Both parishes</option></select></label>
         <label class="filter-label"><span data-i18n="mass">Usual Sunday Mass</span><select id="mass"></select></label>
@@ -49,7 +51,6 @@
       <div id="family-grid" class="family-grid"></div>
       <div id="no-results" class="empty-state" hidden><strong data-i18n="emptyTitle">No families found</strong><p data-i18n="emptyDesc">Try clearing a filter or searching for something else.</p></div>
     </section>
-    <p class="global-disclaimer" data-i18n="footerDisclaimer">Prototype only · No account access, real parishioner data, or database connection</p>
   </main>
   <footer class="site-footer"><div class="container"><span>Our Lady of Guadalupe &amp; St. Patrick Parishes</span><span data-i18n="footer">A community of faith in Milwaukee</span></div></footer>
   <dialog id="profile-dialog" aria-labelledby="profile-name" class="profile-dialog">

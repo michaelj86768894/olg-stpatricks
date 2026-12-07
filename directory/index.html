@@ -8,13 +8,16 @@
    Parish Family Directory | Our Lady of Guadalupe &amp; St. Patrick
   </title>
 <link href="css/directory.css" rel="stylesheet"/>
+<script defer src="js/store.js"></script>
 <script defer="" src="js/directory.js">
 </script>
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
 </head>
 <body>
 <header class="site-header">
 <div class="container header-content">
-<a class="brand" href="../index.html">
+<a class="brand" href="index.html">
 <span class="brand-symbol">
       ✦
      </span>
@@ -42,7 +45,7 @@
 <p data-i18n="tagline">
      Help our parish family recognize and connect with one another.
     </p>
-<p class="demo-directory-nav"><a data-i18n="browseDirectory" href="families.html">Browse sample photo directory →</a></p></div>
+<p class="directory-nav"><a data-i18n="browseDirectory" data-directory-page="families.html" href="families.html">Photo directory</a> · <a data-i18n="staff" data-directory-page="admin.html" href="admin.html">Staff dashboard</a></p></div>
 <section aria-labelledby="language-title" class="panel language-screen" id="language-screen">
 <div class="welcome-mark">
      ✦
@@ -53,6 +56,7 @@
 <p>
      Choose your preferred language / Seleccione su idioma preferido
     </p>
+<p class="field-note">Use fictional names, contact details and photos. / Use nombres, datos de contacto y fotos ficticios.</p>
 <div class="language-options">
 <button class="language-option" data-language="en" type="button">
 <span class="language-icon">
@@ -77,18 +81,14 @@
       </small>
 </button>
 </div>
-<p class="aside">
-     A registration demo / Una demostración de inscripción
-    </p>
+
 </section>
 <section aria-label="Family registration" class="panel registration" hidden="" id="registration">
 <div class="progress-header">
 <span id="step-label">
       Step 1 of 4
      </span>
-<span class="demo-label" data-i18n="demo">
-      DEMO · NOT SUBMITTED
-     </span>
+
 </div>
 <div aria-hidden="true" class="progress-track" id="progress-track">
 <span>
@@ -100,7 +100,7 @@
 <span>
 </span>
 </div>
-<form id="directory-form" novalidate="">
+<form id="directory-form" novalidate="" autocomplete="off">
 <div class="step" data-step="0">
 <div class="step-heading">
 <span class="step-kicker" data-i18n="stepOneKicker">
@@ -109,28 +109,26 @@
 <h2 data-i18n="stepOneTitle">
         Tell us about your family
        </h2>
-<p data-i18n="stepOneDesc">
-        One account per family, managed by a primary adult. Individuals are welcome, too.
-       </p>
+<p data-i18n="stepOneDesc">Register one household, including individuals living on their own.</p>
 </div>
 <div class="form-grid">
 <label class="field wide">
 <span data-i18n="familyName">
          Family name *
         </span>
-<input autocomplete="off" data-placeholder="familyPlaceholder" id="family" maxlength="80" placeholder="e.g., Bautch Family" required=""/>
+<input autocomplete="off" data-placeholder="familyPlaceholder" id="family" maxlength="80" placeholder="Family surname" required=""/>
 </label>
 <label class="field">
 <span data-i18n="firstName">
          Primary adult's first name *
         </span>
-<input autocomplete="given-name" id="first-name" maxlength="60" required=""/>
+<input autocomplete="off" id="first-name" maxlength="60" required=""/>
 </label>
 <label class="field">
 <span data-i18n="lastName">
          Primary adult's last name *
         </span>
-<input autocomplete="family-name" id="last-name" maxlength="60" required=""/>
+<input autocomplete="off" id="last-name" maxlength="60" required=""/>
 </label>
 <div class="wide field">
 <span data-i18n="additionalAdults">
@@ -148,55 +146,51 @@
 </button>
 </div>
 <label class="field">
-<span data-i18n="emailRequired">
-         Account email *
-        </span>
-<input autocomplete="email" id="email" placeholder="name@example.com" required="" type="email"/>
-<p class="field-note" data-i18n="accountInfo">Your email is required to create your account, sign in, and receive account notifications. No account is created in this demo.</p></label>
+<span data-i18n="emailRequired">Contact email *</span>
+<input autocomplete="off" id="email" maxlength="120" placeholder="name@example.com" required="" type="email"/>
+<p class="field-note" data-i18n="accountInfo">Use a fictional address, such as name@example.com.</p></label>
 <label class="field">
 <span data-i18n="phone">
          Phone number (optional)
         </span>
-<input autocomplete="tel" id="phone" placeholder="(414) 555-0123" type="tel"/>
+<input autocomplete="off" id="phone" maxlength="32" placeholder="(414) 555-0123" type="tel"/>
 </label>
 </div>
 <details class="address-details">
 <summary data-i18n="addressSummary">
         Mailing address (optional)
        </summary>
-<p class="field-note" data-i18n="addressHelp">
-        For parish staff. Your full address is only shown to other approved members if you choose to share it.
-       </p>
+<p class="field-note" data-i18n="addressHelp">Choose whether the full address appears in your directory listing.</p>
 <div class="form-grid">
 <label class="field wide">
 <span data-i18n="street">
           Street address
          </span>
-<input autocomplete="address-line1" id="street" maxlength="120"/>
+<input autocomplete="off" id="street" maxlength="120"/>
 </label>
 <label class="field wide">
 <span data-i18n="unit">
           Apartment / Unit
          </span>
-<input autocomplete="address-line2" id="unit" maxlength="50"/>
+<input autocomplete="off" id="unit" maxlength="50"/>
 </label>
 <label class="field">
 <span data-i18n="city">
           City
          </span>
-<input autocomplete="address-level2" id="city" maxlength="70"/>
+<input autocomplete="off" id="city" maxlength="70"/>
 </label>
 <label class="field">
 <span data-i18n="state">
           State
          </span>
-<input autocomplete="address-level1" id="state" maxlength="40"/>
+<input autocomplete="off" id="state" maxlength="40"/>
 </label>
 <label class="field">
 <span data-i18n="zip">
           ZIP code
          </span>
-<input autocomplete="postal-code" id="zip" maxlength="15"/>
+<input autocomplete="off" id="zip" maxlength="15"/>
 </label>
 </div>
 </details>
@@ -292,9 +286,7 @@
 <strong data-i18n="photoTitle">
          Add a family photo
         </strong>
-<p data-i18n="photoNote">
-         Choose a JPG, PNG, or WebP image, up to 5 MB. This demo only previews the photo on your device.
-        </p>
+<p data-i18n="photoNote">Choose a JPG, PNG, or WebP image, up to 5 MB.</p>
 <label class="upload-button" data-i18n="choosePhoto" for="photo">
          Choose photo
         </label>
@@ -305,20 +297,12 @@
 </div>
 </div>
 <div class="privacy-explainer">
-<strong data-i18n="privateTitle">
-        Private parish directory
-       </strong>
-<p data-i18n="privateText">
-        The directory is accessible only to approved, signed-in members of our two parishes—not visitors to the public church website. Authorized staff can access submitted details for parish administration.
-       </p>
+<strong data-i18n="privateTitle">Directory visibility</strong>
+<p data-i18n="privateText">The staff dashboard shows the full registration. The directory shows the details selected below after approval.</p>
 </div>
 <fieldset class="choice-fieldset">
-<legend data-i18n="privacyTitle">
-        What should other approved parishioners see?
-       </legend>
-<p class="field-note" data-i18n="privacyNote">
-        Names and parish affiliation appear in your listing. Choose whether to share the details below.
-       </p>
+<legend data-i18n="privacyTitle">What should appear in the directory?</legend>
+<p class="field-note" data-i18n="privacyNote">Family and adult names, parish, Mass time and ministries appear in your listing. Choose which additional details to show.</p>
 <label class="check-row">
 <input checked="" id="share-photo" type="checkbox"/>
 <span data-i18n="sharePhoto">
@@ -350,13 +334,9 @@
 <div class="newsletter-box">
 <label class="check-row">
 <input id="newsletter" type="checkbox"/>
-<span data-i18n="newsletter">
-         Yes, I'd like to subscribe to the parish email newsletter.
-        </span>
+<span data-i18n="newsletter">I’m interested in receiving the parish newsletter.</span>
 </label>
-<p data-i18n="newsletterNote">
-        Optional and unchecked by default. No signup is sent in this demo.
-       </p>
+<p data-i18n="newsletterNote">Your preference is recorded with your registration.</p>
 </div>
 </div>
 <div class="step" data-step="3" hidden="">
@@ -402,9 +382,7 @@
 </dl>
 <label class="check-row checkbox-card">
 <input id="consent" type="checkbox"/>
-<span data-i18n="consent">
-        I understand that my selected information would be shared with verified directory members after staff approval.
-       </span>
+<span data-i18n="consent">I understand that staff must approve the registration before my selected information appears in the directory.</span>
 </label>
 <div class="approval-note">
 <strong data-i18n="approvalTitle">
@@ -413,9 +391,7 @@
 <p data-i18n="approvalDescription">
         New profiles won't appear in the directory until parish staff approves them.
        </p>
-<p data-i18n="approvalNext">
-        In the real system, confirm your email, then staff reviews your registration during their regular dashboard checks. You’ll receive an approval update by email.
-       </p>
+
 </div>
 </div>
 <p class="error-message" hidden="" id="form-error" role="alert">
@@ -427,9 +403,7 @@
 <button class="button button-primary" data-i18n="continue" id="next" type="button">
        Continue →
       </button>
-<button class="button button-primary" data-i18n="previewFinish" hidden="" id="finish" type="button">
-       Finish demo ✓
-      </button>
+<button class="button button-primary" data-i18n="previewFinish" hidden="" id="finish" type="button">Submit registration</button>
 </div>
 </form>
 </section>
@@ -437,19 +411,11 @@
 <div class="complete-icon">
      ✓
     </div>
-<h2 data-i18n="completeTitle">
-     Your demo is complete!
-    </h2>
-<p data-i18n="completeDescription">
-     This preview did not send or save your information. In the real directory, your registration will go to staff for approval.
-    </p>
-<button class="button button-primary" data-i18n="restart" id="restart" type="button">
-     Start again
-    </button>
+<h2 data-i18n="completeTitle" tabindex="-1">Registration saved</h2>
+<p data-i18n="completeDescription">Your registration is pending review in the staff dashboard on this browser.</p>
+<button class="button button-primary" data-i18n="restart" id="restart" type="button">Register another household</button>
 </section>
-<p class="global-disclaimer" data-i18n="disclaimer">
-    Prototype only · No account creation, database, or data submission
-   </p>
+<p class="global-disclaimer" data-i18n="disclaimer">Use fictional names, contact details and photos. Entries stay in this browser.</p>
 </main>
 <footer class="site-footer">
 <div class="container">
