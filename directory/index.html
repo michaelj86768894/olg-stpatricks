@@ -1,466 +1,465 @@
 <!DOCTYPE html>
+
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <title>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
    Parish Family Directory | Our Lady of Guadalupe &amp; St. Patrick
   </title>
-  <link href="css/directory.css" rel="stylesheet"/>
-  <script defer="" src="js/directory.js">
-  </script>
- </head>
- <body>
-  <header class="site-header">
-   <div class="container header-content">
-    <a class="brand" href="../index.html">
-     <span class="brand-symbol">
+<link href="css/directory.css" rel="stylesheet"/>
+<script defer="" src="js/directory.js">
+</script>
+</head>
+<body>
+<header class="site-header">
+<div class="container header-content">
+<a class="brand" href="../index.html">
+<span class="brand-symbol">
       ✦
      </span>
-     <span>
-      <strong>
+<span>
+<strong>
        Our Lady of Guadalupe &amp; St. Patrick
       </strong>
-      <small data-i18n="parishes">
+<small data-i18n="parishes">
        The Jesuit Parishes of Milwaukee
       </small>
-     </span>
-    </a>
-    <button class="language-toggle" hidden="" id="language-toggle" type="button">
-    </button>
-   </div>
-  </header>
-  <main class="container main-area">
-   <div class="intro">
-    <span class="eyebrow" data-i18n="eyebrow">
+</span>
+</a>
+<button class="language-toggle" hidden="" id="language-toggle" type="button">
+</button>
+</div>
+</header>
+<main class="container main-area">
+<div class="intro">
+<span class="eyebrow" data-i18n="eyebrow">
      PARISH FAMILY DIRECTORY
     </span>
-    <h1 data-i18n="heading">
+<h1 data-i18n="heading">
      A parish where everyone belongs.
     </h1>
-    <p data-i18n="tagline">
+<p data-i18n="tagline">
      Help our parish family recognize and connect with one another.
     </p>
-   </div>
-   <section aria-labelledby="language-title" class="panel language-screen" id="language-screen">
-    <div class="welcome-mark">
+<p class="demo-directory-nav"><a data-i18n="browseDirectory" href="families.html">Browse sample photo directory →</a></p></div>
+<section aria-labelledby="language-title" class="panel language-screen" id="language-screen">
+<div class="welcome-mark">
      ✦
     </div>
-    <h2 id="language-title">
-     Welcome! / &iexcl;Bienvenidos!
+<h2 id="language-title">
+     Welcome! / ¡Bienvenidos!
     </h2>
-    <p>
+<p>
      Choose your preferred language / Seleccione su idioma preferido
     </p>
-    <div class="language-options">
-     <button class="language-option" data-language="en" type="button">
-      <span class="language-icon">
+<div class="language-options">
+<button class="language-option" data-language="en" type="button">
+<span class="language-icon">
        EN
       </span>
-      <strong>
+<strong>
        English
       </strong>
-      <small>
+<small>
        Continue in English
       </small>
-     </button>
-     <button class="language-option" data-language="es" type="button">
-      <span class="language-icon">
+</button>
+<button class="language-option" data-language="es" type="button">
+<span class="language-icon">
        ES
       </span>
-      <strong>
-       Espa&ntilde;ol
+<strong>
+       Español
       </strong>
-      <small>
-       Continuar en espa&ntilde;ol
+<small>
+       Continuar en español
       </small>
-     </button>
-    </div>
-    <p class="aside">
-     A registration demo / Una demostraci&oacute;n de inscripci&oacute;n
+</button>
+</div>
+<p class="aside">
+     A registration demo / Una demostración de inscripción
     </p>
-   </section>
-   <section aria-label="Family registration" class="panel registration" hidden="" id="registration">
-    <div class="progress-header">
-     <span id="step-label">
+</section>
+<section aria-label="Family registration" class="panel registration" hidden="" id="registration">
+<div class="progress-header">
+<span id="step-label">
       Step 1 of 4
      </span>
-     <span class="demo-label" data-i18n="demo">
-      DEMO &middot; NOT SUBMITTED
+<span class="demo-label" data-i18n="demo">
+      DEMO · NOT SUBMITTED
      </span>
-    </div>
-    <div aria-hidden="true" class="progress-track" id="progress-track">
-     <span>
-     </span>
-     <span>
-     </span>
-     <span>
-     </span>
-     <span>
-     </span>
-    </div>
-    <form id="directory-form" novalidate="">
-     <div class="step" data-step="0">
-      <div class="step-heading">
-       <span class="step-kicker" data-i18n="stepOneKicker">
+</div>
+<div aria-hidden="true" class="progress-track" id="progress-track">
+<span>
+</span>
+<span>
+</span>
+<span>
+</span>
+<span>
+</span>
+</div>
+<form id="directory-form" novalidate="">
+<div class="step" data-step="0">
+<div class="step-heading">
+<span class="step-kicker" data-i18n="stepOneKicker">
         01 / HOUSEHOLD
        </span>
-       <h2 data-i18n="stepOneTitle">
+<h2 data-i18n="stepOneTitle">
         Tell us about your family
        </h2>
-       <p data-i18n="stepOneDesc">
+<p data-i18n="stepOneDesc">
         One account per family, managed by a primary adult. Individuals are welcome, too.
        </p>
-      </div>
-      <div class="form-grid">
-       <label class="field wide">
-        <span data-i18n="familyName">
+</div>
+<div class="form-grid">
+<label class="field wide">
+<span data-i18n="familyName">
          Family name *
         </span>
-        <input autocomplete="off" data-placeholder="familyPlaceholder" id="family" maxlength="80" placeholder="e.g., Bautch Family" required=""/>
-       </label>
-       <label class="field">
-        <span data-i18n="firstName">
+<input autocomplete="off" data-placeholder="familyPlaceholder" id="family" maxlength="80" placeholder="e.g., Bautch Family" required=""/>
+</label>
+<label class="field">
+<span data-i18n="firstName">
          Primary adult's first name *
         </span>
-        <input autocomplete="given-name" id="first-name" maxlength="60" required=""/>
-       </label>
-       <label class="field">
-        <span data-i18n="lastName">
+<input autocomplete="given-name" id="first-name" maxlength="60" required=""/>
+</label>
+<label class="field">
+<span data-i18n="lastName">
          Primary adult's last name *
         </span>
-        <input autocomplete="family-name" id="last-name" maxlength="60" required=""/>
-       </label>
-       <div class="wide field">
-        <span data-i18n="additionalAdults">
+<input autocomplete="family-name" id="last-name" maxlength="60" required=""/>
+</label>
+<div class="wide field">
+<span data-i18n="additionalAdults">
          Additional adults (optional)
         </span>
-        <div class="adult-list" id="adults-list">
-        </div>
-        <button class="text-button" id="add-adult" type="button">
-         <span aria-hidden="true">
+<div class="adult-list" id="adults-list">
+</div>
+<button class="text-button" id="add-adult" type="button">
+<span aria-hidden="true">
           ＋
          </span>
-         <span data-i18n="addAdult">
+<span data-i18n="addAdult">
           Add another adult
          </span>
-        </button>
-       </div>
-       <label class="field">
-        <span data-i18n="emailRequired">
+</button>
+</div>
+<label class="field">
+<span data-i18n="emailRequired">
          Account email *
         </span>
-        <input autocomplete="email" id="email" placeholder="name@example.com" required="" type="email"/>
-        <p class="field-note" data-i18n="accountInfo">
-       The email is for future sign-in and account notifications. No account is created in this demo.
-      </p>
-       </label>
-       <label class="field">
-        <span data-i18n="phone">
+<input autocomplete="email" id="email" placeholder="name@example.com" required="" type="email"/>
+<p class="field-note" data-i18n="accountInfo">Your email is required to create your account, sign in, and receive account notifications. No account is created in this demo.</p></label>
+<label class="field">
+<span data-i18n="phone">
          Phone number (optional)
         </span>
-        <input autocomplete="tel" id="phone" placeholder="(414) 555-0123" type="tel"/>
-       </label>
-      </div>
-      <details class="address-details">
-       <summary data-i18n="addressSummary">
+<input autocomplete="tel" id="phone" placeholder="(414) 555-0123" type="tel"/>
+</label>
+</div>
+<details class="address-details">
+<summary data-i18n="addressSummary">
         Mailing address (optional)
        </summary>
-       <p class="field-note" data-i18n="addressHelp">
+<p class="field-note" data-i18n="addressHelp">
         For parish staff. Your full address is only shown to other approved members if you choose to share it.
        </p>
-       <div class="form-grid">
-        <label class="field wide">
-         <span data-i18n="street">
+<div class="form-grid">
+<label class="field wide">
+<span data-i18n="street">
           Street address
          </span>
-         <input autocomplete="address-line1" id="street" maxlength="120"/>
-        </label>
-        <label class="field wide">
-         <span data-i18n="unit">
+<input autocomplete="address-line1" id="street" maxlength="120"/>
+</label>
+<label class="field wide">
+<span data-i18n="unit">
           Apartment / Unit
          </span>
-         <input autocomplete="address-line2" id="unit" maxlength="50"/>
-        </label>
-        <label class="field">
-         <span data-i18n="city">
+<input autocomplete="address-line2" id="unit" maxlength="50"/>
+</label>
+<label class="field">
+<span data-i18n="city">
           City
          </span>
-         <input autocomplete="address-level2" id="city" maxlength="70"/>
-        </label>
-        <label class="field">
-         <span data-i18n="state">
+<input autocomplete="address-level2" id="city" maxlength="70"/>
+</label>
+<label class="field">
+<span data-i18n="state">
           State
          </span>
-         <input autocomplete="address-level1" id="state" maxlength="40"/>
-        </label>
-        <label class="field">
-         <span data-i18n="zip">
+<input autocomplete="address-level1" id="state" maxlength="40"/>
+</label>
+<label class="field">
+<span data-i18n="zip">
           ZIP code
          </span>
-         <input autocomplete="postal-code" id="zip" maxlength="15"/>
-        </label>
-       </div>
-      </details>
-     </div>
-     <div class="step" data-step="1" hidden="">
-      <div class="step-heading">
-       <span class="step-kicker" data-i18n="stepTwoKicker">
+<input autocomplete="postal-code" id="zip" maxlength="15"/>
+</label>
+</div>
+</details>
+
+</div>
+<div class="step" data-step="1" hidden="">
+<div class="step-heading">
+<span class="step-kicker" data-i18n="stepTwoKicker">
         02 / COMMUNITY
        </span>
-       <h2 data-i18n="stepTwoTitle">
+<h2 data-i18n="stepTwoTitle">
         Your parish community
        </h2>
-       <p data-i18n="stepTwoDesc">
+<p data-i18n="stepTwoDesc">
         Help people find you at Mass and through the ministries you love.
        </p>
-      </div>
-      <fieldset class="choice-fieldset">
-       <legend data-i18n="parishQuestion">
+</div>
+<fieldset class="choice-fieldset">
+<legend data-i18n="parishQuestion">
         Which parish do you attend? *
        </legend>
-       <label class="radio-row">
-        <input name="parish" required="" type="radio" value="patrick"/>
-        <span data-i18n="patrick">
+<label class="radio-row">
+<input name="parish" required="" type="radio" value="patrick"/>
+<span data-i18n="patrick">
          St. Patrick's
         </span>
-       </label>
-       <label class="radio-row">
-        <input name="parish" type="radio" value="guadalupe"/>
-        <span data-i18n="guadalupe">
+</label>
+<label class="radio-row">
+<input name="parish" type="radio" value="guadalupe"/>
+<span data-i18n="guadalupe">
          Our Lady of Guadalupe
         </span>
-       </label>
-       <label class="radio-row">
-        <input name="parish" type="radio" value="both"/>
-        <span data-i18n="both">
+</label>
+<label class="radio-row">
+<input name="parish" type="radio" value="both"/>
+<span data-i18n="both">
          Both parishes
         </span>
-       </label>
-      </fieldset>
-      <label class="field">
-       <span data-i18n="massQuestion">
+</label>
+</fieldset>
+<label class="field">
+<span data-i18n="massQuestion">
         Usual Mass time (optional)
        </span>
-       <select id="mass">
-        <option data-i18n="massSelect" value="">
+<select id="mass">
+<option data-i18n="massSelect" value="">
          Select a Mass time
         </option>
-       </select>
-       <small data-i18n="massNote">
+</select>
+<small data-i18n="massNote">
         These are placeholders until we confirm each parish's actual schedule.
        </small>
-      </label>
-      <fieldset class="choice-fieldset">
-       <legend data-i18n="ministriesQuestion">
+</label>
+<fieldset class="choice-fieldset">
+<legend data-i18n="ministriesQuestion">
         Ministry involvement for each adult (optional)
        </legend>
-       <p class="field-note" data-i18n="ministriesNote">
+<p class="field-note" data-i18n="ministriesNote">
         Select each adult's current Mass ministry roles.
        </p>
-       <div id="adult-ministries">
-       </div>
-      </fieldset>
-      <label class="check-row checkbox-card">
-       <input id="volunteer" type="checkbox"/>
-       <span data-i18n="volunteer">
+<div id="adult-ministries">
+</div>
+</fieldset>
+<label class="check-row checkbox-card">
+<input id="volunteer" type="checkbox"/>
+<span data-i18n="volunteer">
         Our household is willing to help provide rides to Mass or parish events.
        </span>
-      </label>
-     </div>
-     <div class="step" data-step="2" hidden="">
-      <div class="step-heading">
-       <span class="step-kicker" data-i18n="stepThreeKicker">
+</label>
+</div>
+<div class="step" data-step="2" hidden="">
+<div class="step-heading">
+<span class="step-kicker" data-i18n="stepThreeKicker">
         03 / PHOTO &amp; PRIVACY
        </span>
-       <h2 data-i18n="stepThreeTitle">
+<h2 data-i18n="stepThreeTitle">
         Put a face to your name
        </h2>
-       <p data-i18n="stepThreeDesc">
+<p data-i18n="stepThreeDesc">
         A photo helps neighbors recognize each other at church. It's optional, but we'd love to see you!
        </p>
-      </div>
-      <div class="photo-upload">
-       <div class="photo-preview" id="photo-preview">
-        <span aria-hidden="true">
+</div>
+<div class="photo-upload">
+<div class="photo-preview" id="photo-preview">
+<span aria-hidden="true">
          ◉
         </span>
-        <small data-i18n="photoPlaceholder">
+<small data-i18n="photoPlaceholder">
          Your photo here
         </small>
-       </div>
-       <div class="photo-copy">
-        <strong data-i18n="photoTitle">
+</div>
+<div class="photo-copy">
+<strong data-i18n="photoTitle">
          Add a family photo
         </strong>
-        <p data-i18n="photoNote">
+<p data-i18n="photoNote">
          Choose a JPG, PNG, or WebP image, up to 5 MB. This demo only previews the photo on your device.
         </p>
-        <label class="upload-button" data-i18n="choosePhoto" for="photo">
+<label class="upload-button" data-i18n="choosePhoto" for="photo">
          Choose photo
         </label>
-        <input accept="image/jpeg,image/png,image/webp" hidden="" id="photo" type="file"/>
-        <button class="text-button" data-i18n="removePhoto" hidden="" id="remove-photo" type="button">
+<input accept="image/jpeg,image/png,image/webp" hidden="" id="photo" type="file"/>
+<button class="text-button" data-i18n="removePhoto" hidden="" id="remove-photo" type="button">
          Remove photo
         </button>
-       </div>
-      </div>
-      <div class="privacy-explainer">
-       <strong data-i18n="privateTitle">
+</div>
+</div>
+<div class="privacy-explainer">
+<strong data-i18n="privateTitle">
         Private parish directory
        </strong>
-       <p data-i18n="privateText">
-        The directory is accessible only to approved, signed-in members of our two parishes&mdash;not visitors to the public church website. Authorized staff can access submitted details for parish administration.
+<p data-i18n="privateText">
+        The directory is accessible only to approved, signed-in members of our two parishes—not visitors to the public church website. Authorized staff can access submitted details for parish administration.
        </p>
-      </div>
-      <fieldset class="choice-fieldset">
-       <legend data-i18n="privacyTitle">
+</div>
+<fieldset class="choice-fieldset">
+<legend data-i18n="privacyTitle">
         What should other approved parishioners see?
        </legend>
-       <p class="field-note" data-i18n="privacyNote">
+<p class="field-note" data-i18n="privacyNote">
         Names and parish affiliation appear in your listing. Choose whether to share the details below.
        </p>
-       <label class="check-row">
-        <input checked="" id="share-photo" type="checkbox"/>
-        <span data-i18n="sharePhoto">
+<label class="check-row">
+<input checked="" id="share-photo" type="checkbox"/>
+<span data-i18n="sharePhoto">
          Show our family photo, if uploaded
         </span>
-       </label>
-       <label class="check-row">
-        <input id="share-email" type="checkbox"/>
-        <span data-i18n="shareEmail">
+</label>
+<label class="check-row">
+<input id="share-email" type="checkbox"/>
+<span data-i18n="shareEmail">
          Show our email address
         </span>
-       </label>
-       <label class="check-row">
-        <input id="share-phone" type="checkbox"/>
-        <span data-i18n="sharePhone">
+</label>
+<label class="check-row">
+<input id="share-phone" type="checkbox"/>
+<span data-i18n="sharePhone">
          Show our phone number
         </span>
-       </label>
-       <label class="check-row">
-        <input id="share-address" type="checkbox"/>
-        <span data-i18n="shareAddress">
+</label>
+<label class="check-row">
+<input id="share-address" type="checkbox"/>
+<span data-i18n="shareAddress">
          Share our complete mailing address
         </span>
-       </label>
-       <p class="field-note" data-i18n="addressAllOrNothing">
+</label>
+<p class="field-note" data-i18n="addressAllOrNothing">
         Your address is shared in full or not at all. It is never shown or searchable in parts.
        </p>
-      </fieldset>
-      <div class="newsletter-box">
-       <label class="check-row">
-        <input id="newsletter" type="checkbox"/>
-        <span data-i18n="newsletter">
+</fieldset>
+<div class="newsletter-box">
+<label class="check-row">
+<input id="newsletter" type="checkbox"/>
+<span data-i18n="newsletter">
          Yes, I'd like to subscribe to the parish email newsletter.
         </span>
-       </label>
-       <p data-i18n="newsletterNote">
+</label>
+<p data-i18n="newsletterNote">
         Optional and unchecked by default. No signup is sent in this demo.
        </p>
-      </div>
-     </div>
-     <div class="step" data-step="3" hidden="">
-      <div class="step-heading">
-       <span class="step-kicker" data-i18n="stepFourKicker">
+</div>
+</div>
+<div class="step" data-step="3" hidden="">
+<div class="step-heading">
+<span class="step-kicker" data-i18n="stepFourKicker">
         04 / REVIEW
        </span>
-       <h2 data-i18n="stepFourTitle">
+<h2 data-i18n="stepFourTitle">
         Review your registration
        </h2>
-       <p data-i18n="stepFourDesc">
+<p data-i18n="stepFourDesc">
         Please check everything before sending a registration to parish staff.
        </p>
-      </div>
-      <div class="review-card">
-       <div class="review-photo" id="review-photo">
+</div>
+<div class="review-card">
+<div class="review-photo" id="review-photo">
         ◉
        </div>
-       <div class="review-main">
-        <span class="muted small" data-i18n="reviewFamily">
+<div class="review-main">
+<span class="muted small" data-i18n="reviewFamily">
          FAMILY PROFILE
         </span>
-        <h3 id="review-family">
-         &mdash;
+<h3 id="review-family">
+         —
         </h3>
-        <p id="review-adults">
-         &mdash;
+<p id="review-adults">
+         —
         </p>
-       </div>
-      </div>
-      <div class="review-edit-links">
-       <button data-edit-step="0" data-i18n="editFamily" type="button">
+</div>
+</div>
+<div class="review-edit-links">
+<button data-edit-step="0" data-i18n="editFamily" type="button">
         Edit family
        </button>
-       <button data-edit-step="1" data-i18n="editParish" type="button">
+<button data-edit-step="1" data-i18n="editParish" type="button">
         Edit parish
        </button>
-       <button data-edit-step="2" data-i18n="editPrivacy" type="button">
+<button data-edit-step="2" data-i18n="editPrivacy" type="button">
         Edit photo &amp; privacy
        </button>
-      </div>
-      <dl class="review-details" id="review-details">
-      </dl>
-      <label class="check-row checkbox-card">
-       <input id="consent" type="checkbox"/>
-       <span data-i18n="consent">
+</div>
+<dl class="review-details" id="review-details">
+</dl>
+<label class="check-row checkbox-card">
+<input id="consent" type="checkbox"/>
+<span data-i18n="consent">
         I understand that my selected information would be shared with verified directory members after staff approval.
        </span>
-      </label>
-      <div class="approval-note">
-       <strong data-i18n="approvalTitle">
+</label>
+<div class="approval-note">
+<strong data-i18n="approvalTitle">
         Staff approval required
        </strong>
-       <p data-i18n="approvalDescription">
+<p data-i18n="approvalDescription">
         New profiles won't appear in the directory until parish staff approves them.
        </p>
-       <p data-i18n="approvalNext">
-        In the real system, confirm your email, then staff reviews your registration during their regular dashboard checks. You&rsquo;ll receive an approval update by email.
+<p data-i18n="approvalNext">
+        In the real system, confirm your email, then staff reviews your registration during their regular dashboard checks. You’ll receive an approval update by email.
        </p>
-      </div>
-     </div>
-     <p class="error-message" hidden="" id="form-error" role="alert">
-     </p>
-     <div class="form-actions">
-      <button class="button button-secondary" data-i18n="back" hidden="" id="back" type="button">
+</div>
+</div>
+<p class="error-message" hidden="" id="form-error" role="alert">
+</p>
+<div class="form-actions">
+<button class="button button-secondary" data-i18n="back" hidden="" id="back" type="button">
        Back
       </button>
-      <button class="button button-primary" data-i18n="continue" id="next" type="button">
-       Continue &rarr;
+<button class="button button-primary" data-i18n="continue" id="next" type="button">
+       Continue →
       </button>
-      <button class="button button-primary" data-i18n="previewFinish" hidden="" id="finish" type="button">
-       Finish demo &checkmark;
+<button class="button button-primary" data-i18n="previewFinish" hidden="" id="finish" type="button">
+       Finish demo ✓
       </button>
-     </div>
-    </form>
-   </section>
-   <section class="panel complete" hidden="" id="complete">
-    <div class="complete-icon">
-     &checkmark;
+</div>
+</form>
+</section>
+<section class="panel complete" hidden="" id="complete">
+<div class="complete-icon">
+     ✓
     </div>
-    <h2 data-i18n="completeTitle">
+<h2 data-i18n="completeTitle">
      Your demo is complete!
     </h2>
-    <p data-i18n="completeDescription">
+<p data-i18n="completeDescription">
      This preview did not send or save your information. In the real directory, your registration will go to staff for approval.
     </p>
-    <button class="button button-primary" data-i18n="restart" id="restart" type="button">
+<button class="button button-primary" data-i18n="restart" id="restart" type="button">
      Start again
     </button>
-   </section>
-   <p class="global-disclaimer" data-i18n="disclaimer">
-    Prototype only &middot; No account creation, database, or data submission
+</section>
+<p class="global-disclaimer" data-i18n="disclaimer">
+    Prototype only · No account creation, database, or data submission
    </p>
-  </main>
-  <footer class="site-footer">
-   <div class="container">
-    <span>
+</main>
+<footer class="site-footer">
+<div class="container">
+<span>
      Our Lady of Guadalupe &amp; St. Patrick Parishes
     </span>
-    <span data-i18n="footer">
+<span data-i18n="footer">
      A community of faith in Milwaukee
     </span>
-   </div>
-  </footer>
- </body>
+</div>
+</footer>
+</body>
 </html>
