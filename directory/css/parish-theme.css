@@ -1,0 +1,108 @@
+/* Parish Family Directory — visual theme overlay
+   Our Lady of Guadalupe & St. Patrick Parishes
+   Load AFTER directory.css, families.css, and admin.css.
+   Styles only; does not change registration, storage, approval, or directory logic.
+*/
+:root {
+  --navy: #1A365D;
+  --blue: #2B6CB0;
+  --ink: #2D3748;
+  --muted: #718096;
+  --line: #E2E8F0;
+  --bg: #F7FAFC;
+  --white: #FFFFFF;
+  --gold: #ECC94B;
+  --shadow: 0 4px 12px rgba(26, 54, 93, .055);
+}
+body { background: var(--bg); color: var(--ink); line-height: 1.6; }
+/* Use the same 1200px page rhythm as the main parish website. */
+.container { width: min(calc(100% - 40px), 1100px); }
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid #E2E8F0;
+  box-shadow: 0 2px 4px rgba(0,0,0,.04);
+  background: #FFFFFF;
+}
+.header-content { min-height: 82px; gap: 18px; }
+.brand { gap: 14px; }
+.brand-symbol {
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+  border-radius: 50%;
+  background: #1A365D;
+  border: 2px solid #ECC94B;
+  color: #ECC94B;
+  box-shadow: 0 0 0 4px #F7FAFC;
+  font-size: 30px;
+}
+.brand strong { font-size: 1rem; color: #1A365D; line-height: 1.25; }
+.brand small { font-size: .76rem; font-style: italic; color: #718096; margin-top: 3px; }
+.header-link, .admin-nav a { color: #4A5568; text-decoration: none; }
+.header-link:hover, .admin-nav a:hover { color: var(--blue); text-decoration: underline; }
+.language-toggle {
+  color: #1A365D;
+  background: #F7FAFC;
+  border: 1px solid #CBD5E0;
+  border-radius: 6px;
+}
+.language-toggle:hover { background: #EBF8FF; }
+.main-area { padding-top: 42px; }
+.intro { margin-bottom: 30px; }
+.eyebrow, .step-kicker { color: #2B6CB0; letter-spacing: .12em; }
+.intro h1 { color: #1A365D; letter-spacing: -.02em; }
+.intro p { color: #718096; }
+.panel {
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,.06);
+  background: #FFFFFF;
+}
+.step-heading h2, .language-screen h2, .complete h2,
+.search-panel h2, .results-top h2, .family-card h3,
+.profile-head h2, .row-head h2 { color: #1A365D; }
+.button, .field input, .field select, .adult-row input,
+.search-input, .filter-label select { border-radius: 6px; }
+.button-primary { background: #1A365D; color: #FFFFFF; }
+.button-primary:hover { background: #2B6CB0; }
+.button-secondary { border-color: #E2E8F0; }
+.button-secondary:hover { background: #F7FAFC; }
+.progress-track span.active { background: #ECC94B; }
+.language-option:focus-visible, .button:focus-visible,
+.header-link:focus-visible, .admin-nav a:focus-visible { outline: 3px solid #2B6CB0; outline-offset: 3px; }
+.language-option:hover { border-color: #2B6CB0; background: #EBF8FF; }
+.welcome-mark { background: #1A365D; color: #ECC94B; }
+.photo-upload { background: #F7FAFC; }
+.privacy-explainer, .approval-note { background: #EBF8FF; }
+.review-card, .checkbox-card, .newsletter-box { background: #F7FAFC; }
+/* Photo directory: calm white cards with church-site navy and gold accents. */
+.family-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,.05);
+  border: 1px solid #E2E8F0;
+}
+.family-card:hover { box-shadow: 0 8px 18px rgba(26,54,93,.10); }
+.family-portrait { background: linear-gradient(145deg, #DFE9F3, #F1F5F9); }
+.portrait-icon { color: #1A365D; }
+.tag { background: #EBF8FF; color: #1A365D; }
+.view-profile { color: #2B6CB0; }
+/* Staff dashboard: preserve dense layout and clear action hierarchy. */
+.statuses button { border-radius: 8px; }
+.statuses button[aria-pressed="true"] { background: #1A365D; border-color: #1A365D; }
+.avatar { background: #EDF2F7; color: #1A365D; }
+.badge { background: #EDF2F7; color: #1A365D; }
+.badge.alert { background: #FFF4C2; color: #6B4E00; }
+/* Main-site navy footer */
+.site-footer { background: #1A365D; border-top: 0; color: #CBD5E0; }
+.site-footer .container { align-items: center; }
+@media (max-width: 680px) {
+  .site-header { position: static; }
+  .header-content { min-height: 0; }
+  .brand-symbol { width: 39px; height: 39px; flex-basis: 39px; font-size: 23px; }
+  .brand strong { font-size: .82rem; }
+  .brand small { font-size: .64rem; }
+  .main-area { padding-top: 28px; }
+  .container { width: min(calc(100% - 26px), 1100px); }
+}
