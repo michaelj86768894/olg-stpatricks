@@ -91,7 +91,7 @@ const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, char => ({
 })[char]);
 const norm = value => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
 const phoneDigits = value => String(value ?? '').replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '');
-const formatDate = value => new Intl.DateTimeFormat(lang, { dateStyle: 'medium', timeZone: 'UTC' }).format(new Date(value));
+const formatDate = value => new Intl.DateTimeFormat(lang, { dateStyle: 'medium', timeZone: 'America/Chicago' }).format(new Date(value));
 
 let records = [];
 
